@@ -2,8 +2,6 @@
 
 # 写点能跑的，记点踩过的
 
-**把想法编译成能跑的东西。**
-
 [![GitHub](https://img.shields.io/badge/GitHub-Liu--Xueting-181717?style=flat-square&logo=github)](https://github.com/Liu-Xueting)
 [![Blog](https://img.shields.io/badge/Blog-vitepress--summary-3fb950?style=flat-square&logo=vitepress)](https://github.com/Liu-Xueting/vitepress-summary)
 ![Focus](https://img.shields.io/badge/Focus-Frontend-4dc9f6?style=flat-square&logo=vuedotjs&logoColor=white)
@@ -47,9 +45,3 @@
 - 🛋️ **在家躺着**：躺着也是一种认真生活的方式，只是姿势比较省电。
 
 ---
-
-## 一点小原则
-
-- **先做完，再做好看。** 原型尽快跑通，再打磨细节和视觉。
-- **把问题记下来。** 每个报错都值得一条笔记，方便之后复查。
-- **对界面要求细致。** 功能正确只是基础，用户第一次操作时不应该感到困惑。
